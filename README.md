@@ -1,2 +1,2 @@
 # aicertificate
-this is my ai certification
+This is my AI Certification
